@@ -1,0 +1,8 @@
+[package]
+name = "savoolii-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Pure-Rust catalog, watchlist, and daily quest logic for @savoolii landing page"
+
+[dependencies]
