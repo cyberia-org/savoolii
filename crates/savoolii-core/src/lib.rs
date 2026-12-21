@@ -222,7 +222,10 @@ mod tests {
     fn video_ids_are_unique() {
         for v in VIDEOS {
             assert_eq!(VIDEOS.iter().filter(|x| x.id == v.id).count(), 1);
-            assert_eq!(VIDEOS.iter().filter(|x| x.video_id == v.video_id).count(), 1);
+            assert_eq!(
+                VIDEOS.iter().filter(|x| x.video_id == v.video_id).count(),
+                1
+            );
         }
     }
 
@@ -231,7 +234,10 @@ mod tests {
         // ID 1 (145m) + ID 4 (190m), duplicate 1 ignored, invalid 999 & "bad" ignored
         assert_eq!(watchlist_summary("1, 4, 1, 999, bad"), (2, 335));
         assert_eq!(watchlist_summary(""), (0, 0));
-        assert_eq!(watchlist_summary_json("2,3"), "{\"count\":2,\"total_mins\":111}");
+        assert_eq!(
+            watchlist_summary_json("2,3"),
+            "{\"count\":2,\"total_mins\":111}"
+        );
     }
 
     #[test]
