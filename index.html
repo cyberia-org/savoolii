@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>✨ savoolii (@savoolii) — oolii gang</title>
+  <meta name="description" content="hey oolii gang! welcome to da channel :p — Official Rust + WASM creator landing page for @savoolii." />
+  <meta property="og:title" content="✨ savoolii (@savoolii)" />
+  <meta property="og:description" content="hey oolii gang! welcome to da channel :p — World of Warcraft, Silksong, indie playthroughs & cozy community streams." />
+  <meta property="og:image" content="assets/avatar.jpg" />
+  <link rel="icon" href="assets/avatar.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="sparkle" aria-hidden="true">✨</span>
+        <span>savoolii</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#featured">Featured</a>
+        <a href="#quest">Daily Quest</a>
+        <a href="#socials">Socials</a>
+      </nav>
+      <span id="wasm-badge" class="wasm-badge" title="Runtime engine status">Loading WASM…</span>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="avatar-ring">
+        <img src="assets/avatar.jpg" alt="savoolii channel avatar" width="160" height="160" />
+      </div>
+      <div class="hero-copy">
+        <span class="handle-pill">@savoolii · oolii gang</span>
+        <h1 id="hero-title">hey oolii gang! welcome to da channel :p</h1>
+        <p class="hero-sub">
+          Cozy chaos, first-time <strong>World of Warcraft</strong> dungeon runs, full indie playthroughs like
+          <strong>Silksong DLC</strong> &amp; <strong>Phantom Blade Zero</strong>, and charity game nights with chat.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://youtube.com/@savoolii?si=s37j_c0xAWDcTLxB" target="_blank" rel="noopener noreferrer">
+            ▶ Watch on YouTube
+          </a>
+          <a class="btn btn-secondary" href="https://www.twitch.tv/savoolii" target="_blank" rel="noopener noreferrer">
+            📺 Live on Twitch
+          </a>
+          <a class="btn btn-ghost" href="https://discord.gg/cXGVd2qH5F" target="_blank" rel="noopener noreferrer">
+            💬 Join Oolii Gang Discord
+          </a>
+        </div>
+        <ul class="topic-pills" aria-label="Channel highlights">
+          <li>⚔️ World of Warcraft</li>
+          <li>🦋 Silksong &amp; Indie Playthroughs</li>
+          <li>🎄 Charity &amp; Game Nights</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="featured" class="section" aria-labelledby="featured-title">
+      <div class="section-head">
+        <div>
+          <h2 id="featured-title">Featured Streams &amp; Playthroughs</h2>
+          <p class="section-sub">Filter VODs and highlights powered by Rust + WebAssembly.</p>
+        </div>
+        <div class="watchlist-bar" aria-live="polite">
+          <span>Watchlist: <strong id="watchlist-count">0</strong> VODs (<strong id="watchlist-mins">0</strong> mins)</span>
+          <button id="clear-watchlist" class="btn-mini" type="button">Clear</button>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div id="tabs" class="tabs" role="tablist" aria-label="Video categories"></div>
+        <label class="search-wrap" for="search">
+          <span class="sr-only">Search videos</span>
+          <input id="search" type="search" placeholder="Search WoW, Silksong, charity…" autocomplete="off" />
+        </label>
+      </div>
+
+      <div id="video-grid" class="video-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="quest" class="section quest-section" aria-labelledby="quest-title">
+      <div class="quest-card">
+        <div>
+          <span class="quest-kicker">Oolii Gang Daily Quest</span>
+          <h2 id="quest-title">Your Cozy Quest for Today</h2>
+          <p id="quest-text" class="quest-text">Loading daily quest…</p>
+        </div>
+        <button id="roll-quest" class="btn btn-primary" type="button">Roll Daily Quest ✨</button>
+      </div>
+    </section>
+
+    <section id="socials" class="section" aria-labelledby="socials-title">
+      <h2 id="socials-title">Hang Out Everywhere</h2>
+      <p class="section-sub">Catch live streams, clips, and community updates across all platforms.</p>
+      <div class="social-grid">
+        <a class="social-card" href="https://youtube.com/@savoolii?si=s37j_c0xAWDcTLxB" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">▶</span>
+          <div>
+            <strong>YouTube</strong>
+            <span>@savoolii · Full VODs &amp; Shorts</span>
+          </div>
+        </a>
+        <a class="social-card" href="https://www.twitch.tv/savoolii" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">📺</span>
+          <div>
+            <strong>Twitch</strong>
+            <span>twitch.tv/savoolii · Live Streams</span>
+          </div>
+        </a>
+        <a class="social-card" href="https://www.tiktok.com/@savoolii" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">🎵</span>
+          <div>
+            <strong>TikTok</strong>
+            <span>@savoolii · Clips &amp; Highlights</span>
+          </div>
+        </a>
+        <a class="social-card" href="https://www.instagram.com/savooliii" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">📸</span>
+          <div>
+            <strong>Instagram</strong>
+            <span>@savooliii · Updates &amp; Reels</span>
+          </div>
+        </a>
+        <a class="social-card" href="https://discord.gg/cXGVd2qH5F" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">💬</span>
+          <div>
+            <strong>Discord</strong>
+            <span>Oolii Gang Community Server</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Community landing page for <a href="https://youtube.com/@savoolii?si=s37j_c0xAWDcTLxB" target="_blank" rel="noopener noreferrer">@savoolii</a> · Built with Rust + WebAssembly by <a href="https://github.com/cyberia-org" target="_blank" rel="noopener noreferrer">cyberia-org</a>.</p>
+      <p>📊 <a href="./cocomo.html">COCOMO II.2000 Web Report</a> · <a href="https://github.com/cyberia-org/savoolii/blob/main/docs/COCOMO-2000-REPORT.md" target="_blank" rel="noopener noreferrer">Markdown Report</a> · <a href="https://github.com/cyberia-org/savoolii" target="_blank" rel="noopener noreferrer">Source on GitHub</a></p>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

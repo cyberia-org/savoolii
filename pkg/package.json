@@ -1,0 +1,17 @@
+{
+  "name": "savoolii-wasm",
+  "type": "module",
+  "description": "WebAssembly bindings for the @savoolii creator landing page",
+  "version": "0.1.0",
+  "license": "MIT",
+  "files": [
+    "savoolii_wasm_bg.wasm",
+    "savoolii_wasm.js",
+    "savoolii_wasm.d.ts"
+  ],
+  "main": "savoolii_wasm.js",
+  "types": "savoolii_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
